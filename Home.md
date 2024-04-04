@@ -1,4 +1,4 @@
-This is an R package containing miscellaneous functions for the multiAsCas12a manuscript (Hsiung et al., 2024). 
+This is an R package containing miscellaneous functions that I find useful, including those used for analyses in the multiAsCas12a manuscript (Hsiung et al., 2024). 
 Functions include: 
 * design of individual and pooled crRNAs
 * screen analysis
